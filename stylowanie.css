@@ -1,0 +1,40 @@
+.kontener{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+}
+h1{
+    text-align: center;
+}
+#kolor{
+    background-color: #0c234c;
+    color: white;
+    text-align: center;
+    line-height: 100px;
+}
+#hex{
+    background-color: #8b7841;
+    text-align: center;
+    line-height: 100px;
+}
+#rgb{
+    background-color: rgb(217, 25, 46);
+    text-align: center;
+    line-height: 100px;
+}
+#rgba{
+    background-color: rgba(203, 200, 172, 1);
+    text-align: center;
+    line-height: 100px;
+}
+#hsl{
+    background-color: hsl(349, 85%, 21%);
+    color: white;
+    text-align: center;
+    line-height: 100px;
+}
+#hsla{
+    background-color: hsla(48, 97%, 58%, 1);
+    text-align: center;
+    line-height: 100px;
+}
